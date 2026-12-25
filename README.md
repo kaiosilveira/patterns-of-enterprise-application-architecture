@@ -1,4 +1,4 @@
-🚧 **This repository is a work in progress. Keep an eye on its [Roadmap](https://github.com/users/kaiosilveira/projects/5/views/1) to check how it's progressing!** 🚧
+**Status:** 5 of the 51 patterns in the book are implemented; base patterns are in progress. Keep an eye on the [Roadmap](https://github.com/users/kaiosilveira/projects/5/views/1) to check how it's progressing!
 
 ---
 
