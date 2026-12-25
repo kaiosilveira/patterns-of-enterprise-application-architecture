@@ -8,7 +8,7 @@ This repository contains the working implementation of the patterns described in
 
 ## Base patterns
 
-Base patterns are commonly used approaches to well-known problems, such as creating objects that are only meant to carry certain values ([value objects](https://github.com/kaiosilveira/poeaa-base-patterns)), setting up a [Registry](https://github.com/kaiosilveira/poeaa-registry/tree/main) to keep track of in-memory instances or even simply configuring a [Money](https://github.com/kaiosilveira/poeaa-money) class.
+Base patterns are commonly used approaches to well-known problems, such as creating objects that are only meant to carry certain values ([Value Object](https://github.com/kaiosilveira/poeaa-value-object)), setting up a [Registry](https://github.com/kaiosilveira/poeaa-registry) to keep track of in-memory instances, giving particular cases their own behavior with a [Special Case](https://github.com/kaiosilveira/poeaa-special-case), configuring a [Money](https://github.com/kaiosilveira/poeaa-money) class or even replacing a problematic service with a [Service Stub](https://github.com/kaiosilveira/poeaa-service-stub) during testing.
 
 | Pattern                                                            | Description                                                                               |
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
